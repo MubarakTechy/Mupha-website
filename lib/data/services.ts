@@ -131,7 +131,7 @@ export const SERVICES: Service[] = [
     title: "Soundproofing",
     short: "Soundproofing",
     summary: "Wall and ceiling build-ups designed to reduce noise transfer between rooms and from outside, for quieter, more comfortable interiors.",
-    image: "wip-x-brace",
+    image: "soundproffing3",
     gallery: ["wip-layered", "wip-circular-b"],
     seoTitle: "Soundproofing Services in Abuja",
     seoDescription:

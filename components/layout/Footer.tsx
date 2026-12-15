@@ -239,9 +239,9 @@ export function Footer() {
               © {new Date().getFullYear()} {SITE.name}. {SITE.rc}.
             </p>
 
-            <p className="max-w-xl italic sm:text-right">
-              {SITE.tagline}
-            </p>
+            <a href="https://www.worbixagency.com.ng" target="_blank" rel="noopener noreferrer" className="max-w-xl italic sm:text-right">
+              {"Design and development by  WorbixAgency"}
+            </a>
 
           </div>
         </div>

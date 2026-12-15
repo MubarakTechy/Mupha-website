@@ -39,7 +39,7 @@ export default function AboutPage() {
           <Reveal delay={0.1} className="lg:col-span-6">
             <div className="grid grid-cols-2 gap-4">
               <Photo name="lobby-ceiling" alt="Lobby ceiling with sculpted triangular light channels" ratio="aspect-[3/4]" sizes="(min-width:1024px) 22vw, 46vw" />
-              <Photo name="triangle-wood-wall" alt="Triangular feature wall with LED edge lighting and wood slats" ratio="aspect-[3/4] mt-10" sizes="(min-width:1024px) 22vw, 46vw" />
+              <Photo name="floating-layered-ceiling-concept" alt="Triangular feature wall with LED edge lighting and wood slats" ratio="aspect-[3/4] mt-10" sizes="(min-width:1024px) 22vw, 46vw" />
             </div>
           </Reveal>
         </div>

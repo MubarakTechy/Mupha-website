@@ -158,6 +158,12 @@ export const IMAGES = {
     "w": 1200,
     "h": 900
   },
+  "floating-layered-ceiling-concept": {
+    "src": "/images/concepts/floating-layered-ceiling-concept.jpg",
+    "w": 1200,
+    "h": 900
+  },
+
 
 
 
