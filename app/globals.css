@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: light; }
+
+@layer base {
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  body { @apply bg-ivory text-graphite font-sans antialiased; overflow-x: hidden; }
+  h1, h2, h3 { @apply font-display; text-wrap: balance; }
+  ::selection { background: #D94B35; color: #F8F6F0; }
+  :focus-visible { outline: 2px solid #D94B35; outline-offset: 3px; }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+  }
+}
+
+@layer components {
+  .container-site { @apply mx-auto w-full max-w-site px-5 sm:px-8 lg:px-12; }
+  .eyebrow { @apply text-[0.72rem] font-semibold uppercase tracking-[0.22em] text-warmred; }
+  .h-display { @apply font-display font-medium leading-[1.02] tracking-tightest; }
+  .btn { @apply inline-flex min-h-[48px] items-center justify-center gap-2 px-6 text-sm font-semibold tracking-wide transition duration-300 active:scale-[0.98]; }
+  .btn-primary { @apply btn bg-warmred text-ivory hover:bg-warmred-dark; }
+  .btn-dark { @apply btn bg-graphite text-ivory hover:bg-black; }
+  .btn-outline { @apply btn border border-graphite/30 text-graphite hover:border-graphite hover:bg-graphite hover:text-ivory; }
+  .btn-outline-light { @apply btn border border-ivory/40 text-ivory hover:border-ivory hover:bg-ivory hover:text-graphite; }
+  .field { @apply w-full border border-graphite/25 bg-white/70 px-4 py-3 text-base text-graphite placeholder:text-graphite/40 transition focus:border-warmred focus:bg-white focus:outline-none focus:ring-2 focus:ring-warmred/25; }
+  .field[aria-invalid="true"] { @apply border-warmred bg-warmred/5; }
+}
